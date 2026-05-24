@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "savedAt": "2026-05-19T05:29:16.352Z",
+  "activeProjectId": "4df39c50-cf0e-4e46-8a8a-0717570daa26",
+  "projects": [
+    {
+      "id": "4df39c50-cf0e-4e46-8a8a-0717570daa26",
+      "name": "默认项目",
+      "createdAt": 1779168555560,
+      "updatedAt": 1779168555899
+    }
+  ],
+  "projectRecords": {
+    "4df39c50-cf0e-4e46-8a8a-0717570daa26": {
+      "nodes": [],
+      "edges": [],
+      "viewport": {
+        "x": 360,
+        "y": 160,
+        "zoom": 0.92
+      },
+      "time": 1779168556352
+    }
+  },
+  "histories": {
+    "4df39c50-cf0e-4e46-8a8a-0717570daa26": []
+  }
+}

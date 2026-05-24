@@ -1,0 +1,23 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "Vite Dev Server",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["vite", "--host", "127.0.0.1"],
+      "port": 5173
+    },
+    {
+      "name": "Backend API Server",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["server.mjs"],
+      "port": 8787
+    },
+    {
+      "name": "Electron App (Full)",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "app:dev"],
+      "port": 47873
+    }
+  ]
+}
