@@ -34,3 +34,10 @@ public/uploads/
 *.njsproj
 *.sln
 *.sw?
+
+# Workspace runtime
+.tapflow-workspace.json
+workspace-backups/
+
+# Claude temp files
+.tmp/
